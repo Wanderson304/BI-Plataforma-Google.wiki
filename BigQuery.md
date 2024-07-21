@@ -1,3 +1,3 @@
 **BigQuery**
 
-Plataforma com Big Query do Zero usando Python, Airflow, dbt, soda e docker | Part Alan Lanceloth
+Plataforma com Big Query do Zero usando Python, Airflow, dbt](https://www.youtube.com/watch?v=NP08fHker5U) <br>
